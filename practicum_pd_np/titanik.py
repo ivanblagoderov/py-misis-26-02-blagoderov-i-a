@@ -1,10 +1,12 @@
+from pathlib import Path
+
 import pandas as pd
 import numpy as np
 
 pd.set_option("display.max_columns", None)
 pd.set_option("display.width", 200)
 
-df = pd.read_csv("/Users/vanek/Downloads/train (1).csv")
+df = pd.read_csv(Path(__file__).with_name("train (1).csv"))
 
 n = int(input("кол-во строк для отображения: "))
 print(df.head(n))
